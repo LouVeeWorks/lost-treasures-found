@@ -1,0 +1,1333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kyleah's Treasure Box — Handcrafted Jewelry & Refurbished Goods in Las Vegas, NV</title>
+  <meta name="description" content="Where broken pieces become beautiful things. Handcrafted jewelry, wind chimes & delicate home goods in Las Vegas, NV. Every piece is one-of-a-kind, made with love." />
+  <meta name="author" content="Lost Treasures Found" />
+  <meta name="keywords" content="handcrafted Las Vegas, refurbished furniture Las Vegas, crafting boutique Nevada, upcycled decor Las Vegas, vintage treasures NV, handmade gifts Las Vegas" />
+  <meta name="geo.region" content="US-NV" />
+  <meta name="geo.placename" content="Las Vegas, Nevada" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lost Treasures Found — Handcrafted & Refurbished Goods" />
+  <meta property="og:description" content="One-of-a-kind handcrafted and refurbished pieces in Las Vegas, NV." />
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["LocalBusiness", "Store"],
+        "name": "Kyleah's Treasure Box",
+        "description": "Where broken pieces become beautiful things. Handcrafted jewelry, wind chimes, and delicate home goods in Las Vegas, NV. Every piece is one-of-a-kind, made with love.",
+        "telephone": "(402) 297-9595",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Las Vegas",
+          "addressRegion": "NV",
+          "addressCountry": "US"
+        },
+        "geo": { "@type": "GeoCoordinates", "latitude": 36.1699, "longitude": -115.1398 },
+        "priceRange": "$$",
+        "paymentAccepted": "Cash, Venmo, CashApp, PayPal, Apple Pay",
+        "openingHoursSpecification": [{ "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "09:00", "closes": "18:00" }]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "Are all items truly one-of-a-kind?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Every piece is handcrafted or refurbished individually. Once it's sold, it's gone — though we can sometimes create something similar on request." } },
+          { "@type": "Question", "name": "How do I purchase an item?", "acceptedAnswer": { "@type": "Answer", "text": "Call or text us at (402) 297-9595. We accept Venmo, CashApp, PayPal, Apple Pay, and cash." } },
+          { "@type": "Question", "name": "Do you do custom orders?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely! We love bringing your vision to life. Reach out to discuss your idea and we'll put together a custom piece just for you." } },
+          { "@type": "Question", "name": "Can I pick up locally in Las Vegas?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, local pickup is available in Las Vegas, NV. We can also arrange shipping for most items." } }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,600&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ── TOKENS ───────────────────────────────────────── */
+    :root {
+      --navy:    #1a1040;
+      --plum:    #6b2d8b;
+      --violet:  #9b59b6;
+      --peri:    #7b8cde;
+      --blush:   #e8a0bf;
+      --lavender:#d4b8e0;
+      --cream:   #fdf6ff;
+      --white:   #ffffff;
+      --text:    #2d1f3d;
+      --muted:   #6e5a80;
+      --border:  #e2d4f0;
+      --grad:    linear-gradient(135deg, var(--navy) 0%, var(--plum) 50%, #4a1a6b 100%);
+      --grad-soft: linear-gradient(135deg, #f8f0ff 0%, #fce4f4 100%);
+      --radius:  14px;
+      --shadow:  0 4px 24px rgba(107,45,139,0.12);
+      --shadow-lg: 0 8px 40px rgba(107,45,139,0.18);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1,h2,h3,h4 { font-family: 'Playfair Display', serif; line-height: 1.2; }
+
+    a { color: inherit; text-decoration: none; }
+
+    img { max-width: 100%; height: auto; display: block; }
+
+    /* ── STICKY NAV ───────────────────────────────────── */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      background: rgba(26,16,64,0.96);
+      backdrop-filter: blur(10px);
+      padding: 0.9rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.1rem; font-style: italic;
+      color: var(--lavender);
+      letter-spacing: 0.02em;
+    }
+    .nav-cta {
+      background: linear-gradient(135deg, var(--blush), var(--violet));
+      color: var(--white);
+      padding: 0.5rem 1.4rem;
+      border-radius: 50px;
+      font-weight: 700; font-size: 0.85rem;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .nav-cta:hover { transform: translateY(-1px); box-shadow: 0 4px 16px rgba(232,160,191,0.4); }
+
+    /* ── HERO ─────────────────────────────────────────── */
+    .hero {
+      background: var(--grad);
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      padding: 8rem 2rem 5rem;
+      position: relative; overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    /* Floating gem signature element */
+    .hero-gems {
+      position: absolute; top: 0; left: 0; right: 0; bottom: 0;
+      pointer-events: none; overflow: hidden;
+    }
+    .gem {
+      position: absolute;
+      width: 12px; height: 12px;
+      background: var(--blush);
+      clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+      opacity: 0.15;
+      animation: floatGem linear infinite;
+    }
+    @keyframes floatGem {
+      0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.15; }
+      90% { opacity: 0.15; }
+      100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+    }
+    .hero-eyebrow {
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--blush);
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.5rem);
+      color: var(--white);
+      max-width: 800px;
+      margin-bottom: 1.2rem;
+    }
+    .hero h1 em {
+      font-style: italic; color: var(--lavender);
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(255,255,255,0.75);
+      max-width: 560px;
+      margin-bottom: 2.5rem;
+    }
+    .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--blush), var(--violet));
+      color: var(--white);
+      padding: 1rem 2.2rem;
+      border-radius: 50px; font-weight: 700; font-size: 1rem;
+      box-shadow: 0 4px 20px rgba(232,160,191,0.35);
+      transition: transform 0.2s, box-shadow 0.2s;
+      border: none; cursor: pointer;
+    }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(232,160,191,0.5); }
+    .btn-outline {
+      border: 2px solid rgba(255,255,255,0.4);
+      color: var(--white);
+      padding: 1rem 2.2rem;
+      border-radius: 50px; font-weight: 700; font-size: 1rem;
+      transition: background 0.2s, border-color 0.2s;
+      background: transparent; cursor: pointer;
+    }
+    .btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.7); }
+    .hero-trust {
+      margin-top: 3rem;
+      display: flex; gap: 2rem; flex-wrap: wrap; justify-content: center;
+    }
+    .trust-pill {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 50px; padding: 0.4rem 1rem;
+      font-size: 0.82rem; color: rgba(255,255,255,0.7);
+      display: flex; align-items: center; gap: 0.4rem;
+    }
+
+    /* ── SECTION WRAPPER ──────────────────────────────── */
+    .section { padding: 5rem 2rem; max-width: 1100px; margin: 0 auto; }
+    .section-header { text-align: center; margin-bottom: 3rem; }
+    .section-header .eyebrow {
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.2em;
+      text-transform: uppercase; color: var(--violet);
+      display: block; margin-bottom: 0.6rem;
+    }
+    .section-header h2 { font-size: clamp(1.8rem, 4vw, 2.8rem); color: var(--navy); }
+    .section-header p { color: var(--muted); margin-top: 0.8rem; font-size: 1.05rem; max-width: 560px; margin-inline: auto; }
+
+    /* ── SHOP / INVENTORY ─────────────────────────────── */
+    #shop { background: var(--grad-soft); padding: 5rem 2rem; }
+    .shop-inner { max-width: 1100px; margin: 0 auto; }
+    .shop-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.8rem;
+      margin-top: 2.5rem;
+    }
+    .item-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s, box-shadow 0.25s;
+      border: 1px solid var(--border);
+    }
+    .item-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+    .item-img-wrap {
+      width: 100%; aspect-ratio: 4/3;
+      background: var(--grad-soft);
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; position: relative;
+    }
+    .item-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .item-img-placeholder {
+      display: flex; flex-direction: column; align-items: center; gap: 0.5rem;
+      color: var(--muted); font-size: 0.85rem; text-align: center; padding: 1rem;
+    }
+    .item-img-placeholder .gem-icon { font-size: 2.5rem; }
+    .item-badge {
+      position: absolute; top: 0.7rem; right: 0.7rem;
+      background: var(--plum); color: var(--white);
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em;
+      padding: 0.2rem 0.6rem; border-radius: 50px;
+      text-transform: uppercase;
+    }
+    .item-body { padding: 1.2rem 1.4rem 1.4rem; }
+    .item-title { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: var(--navy); margin-bottom: 0.4rem; }
+    .item-desc { font-size: 0.88rem; color: var(--muted); line-height: 1.55; margin-bottom: 1rem; }
+    .item-footer { display: flex; align-items: center; justify-content: space-between; }
+    .item-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem; font-weight: 800;
+      color: var(--plum);
+    }
+    .item-cta {
+      background: var(--grad);
+      color: var(--white);
+      padding: 0.5rem 1.1rem;
+      border-radius: 50px; font-size: 0.82rem; font-weight: 700;
+      border: none; cursor: pointer;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .item-cta:hover { opacity: 0.9; transform: scale(1.03); }
+    .sold-badge {
+      background: #e0e0e0; color: #888;
+      padding: 0.5rem 1.1rem;
+      border-radius: 50px; font-size: 0.82rem; font-weight: 700;
+    }
+
+    /* Empty state */
+    .shop-empty {
+      text-align: center; padding: 4rem 2rem;
+      color: var(--muted);
+      grid-column: 1 / -1;
+    }
+    .shop-empty .big-gem { font-size: 4rem; margin-bottom: 1rem; }
+
+    /* ── WHAT'S INCLUDED ──────────────────────────────── */
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.2rem;
+    }
+    .check-item {
+      display: flex; align-items: flex-start; gap: 0.9rem;
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.2rem;
+      box-shadow: var(--shadow);
+    }
+    .check-icon {
+      width: 36px; height: 36px; flex-shrink: 0;
+      background: var(--grad);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+    }
+    .check-text strong { display: block; font-size: 0.95rem; color: var(--navy); margin-bottom: 0.2rem; }
+    .check-text span { font-size: 0.83rem; color: var(--muted); }
+
+    /* ── ADD-ONS ──────────────────────────────────────── */
+    #addons { background: var(--grad); padding: 5rem 2rem; }
+    .addons-inner { max-width: 1100px; margin: 0 auto; }
+    .addons-inner .section-header h2 { color: var(--white); }
+    .addons-inner .section-header p { color: rgba(255,255,255,0.7); }
+    .addons-inner .eyebrow { color: var(--blush); }
+    .addons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 1.2rem; margin-top: 2.5rem;
+    }
+    .addon-card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: var(--radius); padding: 1.4rem;
+      transition: background 0.2s;
+    }
+    .addon-card:hover { background: rgba(255,255,255,0.14); }
+    .addon-emoji { font-size: 1.8rem; margin-bottom: 0.6rem; }
+    .addon-name { font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--white); margin-bottom: 0.3rem; }
+    .addon-desc { font-size: 0.82rem; color: rgba(255,255,255,0.65); }
+
+    /* ── PRICING ──────────────────────────────────────── */
+    .pricing-banner {
+      background: var(--white);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      max-width: 700px; margin: 0 auto;
+    }
+    .pricing-banner h3 { font-size: 1.6rem; color: var(--navy); margin-bottom: 1rem; }
+    .pricing-banner p { color: var(--muted); margin-bottom: 0.8rem; font-size: 0.95rem; }
+    .pricing-pays {
+      display: flex; flex-wrap: wrap; gap: 0.6rem;
+      justify-content: center; margin-top: 1.5rem;
+    }
+    .pay-pill {
+      background: var(--grad-soft);
+      border: 1px solid var(--border);
+      border-radius: 50px; padding: 0.4rem 1rem;
+      font-size: 0.82rem; font-weight: 700; color: var(--plum);
+    }
+
+    /* ── REVIEWS ──────────────────────────────────────── */
+    #reviews { background: var(--grad-soft); padding: 5rem 2rem; }
+    .reviews-inner { max-width: 1100px; margin: 0 auto; }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.4rem; margin-top: 2.5rem;
+    }
+    .review-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 1.6rem;
+      box-shadow: var(--shadow);
+    }
+    .review-stars { color: #f5a623; font-size: 1rem; margin-bottom: 0.7rem; letter-spacing: 0.05em; }
+    .review-text { font-size: 0.92rem; color: var(--text); line-height: 1.6; margin-bottom: 1rem; font-style: italic; }
+    .review-author { font-size: 0.82rem; font-weight: 700; color: var(--plum); }
+
+    /* ── FAQ ──────────────────────────────────────────── */
+    .faq-list { max-width: 700px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
+    .faq-item {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%; text-align: left;
+      padding: 1.2rem 1.4rem;
+      background: none; border: none; cursor: pointer;
+      font-family: 'Playfair Display', serif; font-size: 1rem; color: var(--navy);
+      display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+    }
+    .faq-q span.arrow { font-size: 1.2rem; transition: transform 0.25s; flex-shrink: 0; color: var(--violet); }
+    .faq-item.open .faq-q span.arrow { transform: rotate(180deg); }
+    .faq-a {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.25s;
+      font-size: 0.92rem; color: var(--muted); line-height: 1.65;
+      padding: 0 1.4rem;
+    }
+    .faq-item.open .faq-a { max-height: 300px; padding: 0 1.4rem 1.2rem; }
+
+    /* ── STICKY BOTTOM CTA ────────────────────────────── */
+    .sticky-cta {
+      position: fixed; bottom: 0; left: 0; right: 0; z-index: 99;
+      background: var(--navy);
+      border-top: 2px solid var(--plum);
+      padding: 0.9rem 2rem;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 1rem; flex-wrap: wrap;
+      box-shadow: 0 -4px 20px rgba(0,0,0,0.3);
+    }
+    .sticky-text { color: rgba(255,255,255,0.85); font-size: 0.9rem; }
+    .sticky-text strong { color: var(--lavender); }
+    .sticky-btn {
+      background: linear-gradient(135deg, var(--blush), var(--violet));
+      color: var(--white); padding: 0.65rem 1.8rem;
+      border-radius: 50px; font-weight: 700; font-size: 0.9rem;
+      border: none; cursor: pointer; white-space: nowrap;
+      transition: transform 0.2s;
+    }
+    .sticky-btn:hover { transform: scale(1.04); }
+
+    /* ── FOOTER ───────────────────────────────────────── */
+    footer {
+      background: var(--navy); color: rgba(255,255,255,0.5);
+      text-align: center; padding: 2.5rem 2rem 6rem;
+      font-size: 0.82rem; line-height: 1.8;
+    }
+    footer strong { color: var(--lavender); }
+
+    /* ── ADMIN PANEL ──────────────────────────────────── */
+    #admin-panel {
+      display: none;
+      position: fixed; inset: 0; z-index: 200;
+      background: rgba(26,16,64,0.92);
+      backdrop-filter: blur(8px);
+      overflow-y: auto;
+      padding: 2rem 1rem;
+    }
+    #admin-panel.open { display: block; }
+    .admin-box {
+      background: var(--white);
+      border-radius: var(--radius);
+      max-width: 540px; margin: 0 auto;
+      padding: 2rem;
+      box-shadow: var(--shadow-lg);
+    }
+    .admin-box h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--navy); font-size: 1.4rem; margin-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border); padding-bottom: 0.8rem;
+    }
+    .form-group { margin-bottom: 1.2rem; }
+    .form-group label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--plum); margin-bottom: 0.4rem; text-transform: uppercase; letter-spacing: 0.05em; }
+    .form-group input, .form-group textarea, .form-group select {
+      width: 100%; padding: 0.75rem 1rem;
+      border: 1.5px solid var(--border); border-radius: 8px;
+      font-family: 'Nunito', sans-serif; font-size: 0.95rem; color: var(--text);
+      background: var(--cream);
+      transition: border-color 0.2s;
+      -webkit-appearance: none;
+    }
+    .form-group input:focus, .form-group textarea:focus, .form-group select:focus {
+      outline: none; border-color: var(--violet);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .img-preview-wrap {
+      margin-top: 0.6rem;
+      width: 100%; aspect-ratio: 4/3;
+      border: 2px dashed var(--border); border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      overflow: hidden; background: var(--grad-soft);
+      cursor: pointer;
+    }
+    .img-preview-wrap img { width: 100%; height: 100%; object-fit: cover; }
+    .img-preview-wrap .upload-hint { color: var(--muted); font-size: 0.85rem; text-align: center; padding: 1rem; }
+    .admin-btns { display: flex; gap: 0.8rem; margin-top: 1.5rem; }
+    .btn-save {
+      flex: 1; background: var(--grad);
+      color: var(--white); padding: 0.9rem;
+      border-radius: 50px; font-weight: 700; font-size: 0.95rem;
+      border: none; cursor: pointer;
+    }
+    .btn-cancel {
+      background: var(--cream); color: var(--muted);
+      padding: 0.9rem 1.4rem; border-radius: 50px;
+      font-weight: 700; font-size: 0.95rem;
+      border: 1.5px solid var(--border); cursor: pointer;
+    }
+    .admin-trigger {
+      position: fixed; bottom: 5rem; right: 1.5rem; z-index: 150;
+      width: 52px; height: 52px; border-radius: 50%;
+      background: var(--plum); color: var(--white);
+      border: none; cursor: pointer;
+      font-size: 1.4rem;
+      box-shadow: 0 4px 16px rgba(107,45,139,0.4);
+      display: flex; align-items: center; justify-content: center;
+      transition: transform 0.2s;
+    }
+    .admin-trigger:hover { transform: scale(1.1); }
+
+    /* ── TREASURE SCENE ───────────────────────────────── */
+    .treasure-scene {
+      display: flex; justify-content: center;
+      margin-bottom: 0.5rem;
+    }
+    .treasure-svg {
+      width: min(500px, 95vw);
+      filter: drop-shadow(0 0 32px rgba(232,160,191,0.5));
+    }
+    #box-lid {
+      transition: transform 1.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    }
+    #box-lid.open {
+      transform: rotate(-110deg) translateY(-10px);
+    }
+    #box-light { transition: opacity 1s ease 0.8s; }
+    #box-light.show { opacity: 1; }
+    #floating-treasures { transition: opacity 0.8s ease 1.2s; }
+    #floating-treasures.show { opacity: 1; }
+    #finished-piece { transition: opacity 0.8s ease 2s; }
+    #finished-piece.show { opacity: 1; }
+
+    .float-item {
+      animation: floatUp 3s ease-in-out infinite alternate;
+    }
+    @keyframes floatUp {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-8px); }
+    }
+
+    /* ── STORY SCROLL ─────────────────────────────────── */
+    .story-scroll {
+      max-width: 600px; margin: 0.8rem auto;
+      display: flex; flex-direction: column; gap: 0.3rem;
+    }
+    .story-line {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: clamp(0.9rem, 2vw, 1.1rem);
+      color: rgba(255,255,255,0.0);
+      line-height: 1.6;
+      transition: color 0.8s ease, transform 0.8s ease;
+      transform: translateY(8px);
+    }
+    .story-line.visible {
+      color: rgba(255,255,255,0.82);
+      transform: translateY(0);
+    }
+    .story-line em { color: var(--blush); font-style: italic; }
+
+    /* ── HERO TAGLINE ─────────────────────────────────── */
+    .hero-tagline {
+      font-size: 0.95rem; color: rgba(255,255,255,0.65);
+      margin-bottom: 1.5rem; line-height: 1.7;
+    }
+
+    /* ── TRANSFORMATION BANNER ────────────────────────── */
+    .transformation {
+      background: var(--grad);
+      padding: 4rem 2rem; text-align: center;
+    }
+    .transformation-inner { max-width: 800px; margin: 0 auto; }
+    .transformation blockquote {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+      font-style: italic; color: var(--lavender);
+      line-height: 1.7; margin-bottom: 1.5rem;
+    }
+    .transformation p {
+      font-size: clamp(0.9rem, 2vw, 1.05rem);
+      color: rgba(255,255,255,0.75); margin-bottom: 1rem; line-height: 1.8;
+    }
+    .transformation-words {
+      display: flex; justify-content: center; gap: 2rem;
+      flex-wrap: wrap; margin-top: 2rem;
+    }
+    .transformation-word {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1rem, 2.5vw, 1.4rem);
+      font-weight: 800; letter-spacing: 0.12em;
+      text-transform: uppercase;
+      background: linear-gradient(135deg, var(--blush), var(--lavender), var(--peri));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ── SPARKLE BURST ────────────────────────────────── */
+    .sparkle-burst {
+      font-size: 1.5rem; letter-spacing: 0.3em;
+      margin: 1rem 0; opacity: 0.8;
+      animation: twinkle 2s ease-in-out infinite alternate;
+    }
+    @keyframes twinkle {
+      0% { opacity: 0.5; transform: scale(0.97); }
+      100% { opacity: 1; transform: scale(1.03); }
+    }
+    .firework {
+      display: inline-block;
+      animation: pop 1.5s ease-in-out infinite alternate;
+    }
+    .firework:nth-child(2) { animation-delay: 0.3s; }
+    .firework:nth-child(3) { animation-delay: 0.6s; }
+    @keyframes pop {
+      0% { transform: scale(1) rotate(-5deg); }
+      100% { transform: scale(1.2) rotate(5deg); }
+    }
+
+    /* ── DIVIDER ──────────────────────────────────────── */
+    .gem-divider {
+      text-align: center; padding: 1.5rem 0;
+      color: var(--violet); font-size: 1.2rem; letter-spacing: 0.5em;
+      opacity: 0.4;
+    }
+
+    /* ── RESPONSIVE ───────────────────────────────────── */
+    @media (max-width: 600px) {
+      .nav { padding: 0.8rem 1.2rem; }
+      .nav-logo { font-size: 0.95rem; }
+      .hero { padding: 7rem 1.2rem 4rem; }
+      .section { padding: 3.5rem 1.2rem; }
+      #addons, #reviews { padding: 3.5rem 1.2rem; }
+      .sticky-cta { flex-direction: column; text-align: center; padding: 0.8rem 1.2rem; }
+      .admin-box { padding: 1.4rem; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gem { animation: none; }
+      * { transition: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────── -->
+<nav class="nav">
+  <span class="nav-logo">✦ Kyleah's Treasure Box</span>
+  <a href="tel:4022979595" class="nav-cta">Call to Buy</a>
+</nav>
+
+<!-- ── HERO ────────────────────────────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero-gems" id="gems-container"></div>
+  <canvas id="fireworks-canvas" style="position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1;"></canvas>
+
+  <div style="position:relative;z-index:2;width:100%;max-width:900px;margin:0 auto;text-align:center;">
+
+    <!-- Animated Treasure Box SVG -->
+    <div class="treasure-scene" id="treasure-scene">
+      <svg viewBox="0 0 500 420" xmlns="http://www.w3.org/2000/svg" class="treasure-svg" aria-label="Kyleah's Treasure Box overflowing with beautiful creations">
+        <defs>
+          <!-- Glows -->
+          <radialGradient id="glowGrad" cx="50%" cy="75%" r="55%">
+            <stop offset="0%" stop-color="#e8a0bf" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#6b2d8b" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="lightGrad" cx="50%" cy="100%" r="80%">
+            <stop offset="0%" stop-color="#fff8e1" stop-opacity="0.95"/>
+            <stop offset="60%" stop-color="#e8a0bf" stop-opacity="0.4"/>
+            <stop offset="100%" stop-color="#6b2d8b" stop-opacity="0"/>
+          </radialGradient>
+          <radialGradient id="crystalGrad" cx="30%" cy="20%" r="70%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9"/>
+            <stop offset="100%" stop-color="#d4b8e0" stop-opacity="0.7"/>
+          </radialGradient>
+          <radialGradient id="gemPinkGrad" cx="30%" cy="20%" r="70%">
+            <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+            <stop offset="100%" stop-color="#e8a0bf" stop-opacity="0.9"/>
+          </radialGradient>
+          <filter id="glow-filter">
+            <feGaussianBlur stdDeviation="3" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+          <filter id="sparkle-filter">
+            <feGaussianBlur stdDeviation="1.5" result="blur"/>
+            <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+          </filter>
+        </defs>
+
+        <!-- Ground glow -->
+        <ellipse cx="250" cy="370" rx="170" ry="35" fill="url(#glowGrad)"/>
+
+        <!-- ── OVERFLOWING TREASURES (behind box, spread wide) ── -->
+        <!-- Far left scatter -->
+        <g class="float-item" style="animation-delay:0.1s" filter="url(#sparkle-filter)">
+          <polygon points="42,180 52,150 62,180 52,200" fill="url(#crystalGrad)" opacity="0.95"/>
+          <polygon points="47,165 52,150 57,165" fill="white" opacity="0.5"/>
+        </g>
+        <g class="float-item" style="animation-delay:0.9s">
+          <circle cx="28" cy="230" r="9" fill="#9b59b6" opacity="0.85"/>
+          <circle cx="45" cy="220" r="7" fill="#e8a0bf" opacity="0.85"/>
+          <circle cx="60" cy="228" r="8" fill="#7b8cde" opacity="0.85"/>
+          <path d="M28,230 Q44,215 60,228" stroke="#f5c842" stroke-width="1.5" fill="none" opacity="0.7"/>
+        </g>
+        <text x="18" y="200" font-size="22" class="float-item" style="animation-delay:0.4s" filter="url(#sparkle-filter)">✨</text>
+        <text x="55" y="260" font-size="16" class="float-item" style="animation-delay:1.2s">💜</text>
+
+        <!-- Left side spill -->
+        <g class="float-item" style="animation-delay:0.6s">
+          <!-- Key -->
+          <circle cx="85" cy="195" r="13" fill="none" stroke="#f5c842" stroke-width="3.5"/>
+          <line x1="96" y1="204" x2="118" y2="228" stroke="#f5c842" stroke-width="3.5"/>
+          <line x1="112" y1="222" x2="118" y2="216" stroke="#f5c842" stroke-width="2.5"/>
+          <line x1="116" y1="226" x2="122" y2="220" stroke="#f5c842" stroke-width="2.5"/>
+          <circle cx="85" cy="195" r="7" fill="#3d1a5c"/>
+          <circle cx="85" cy="195" r="3" fill="#f5c842" opacity="0.5"/>
+        </g>
+        <g class="float-item" style="animation-delay:1.4s" filter="url(#sparkle-filter)">
+          <polygon points="100,265 108,240 116,265 108,278" fill="url(#gemPinkGrad)"/>
+          <polygon points="104,258 108,240 112,258" fill="white" opacity="0.5"/>
+        </g>
+        <text x="68" y="155" font-size="26" class="float-item" style="animation-delay:0.7s">🦋</text>
+        <text x="30" y="170" font-size="14" class="float-item" style="animation-delay:1.6s" filter="url(#sparkle-filter)">💎</text>
+
+        <!-- Right side spill -->
+        <g class="float-item" style="animation-delay:0.5s" filter="url(#sparkle-filter)">
+          <polygon points="355,170 365,140 375,170 365,188" fill="url(#crystalGrad)" opacity="0.95"/>
+          <polygon points="360,158 365,140 370,158" fill="white" opacity="0.5"/>
+        </g>
+        <g class="float-item" style="animation-delay:1.1s">
+          <!-- Bead strand right -->
+          <circle cx="360" cy="230" r="8" fill="#9b59b6"/>
+          <circle cx="376" cy="222" r="8" fill="#e8a0bf"/>
+          <circle cx="392" cy="218" r="8" fill="#7b8cde"/>
+          <circle cx="408" cy="222" r="8" fill="#d4b8e0"/>
+          <circle cx="424" cy="230" r="8" fill="#9b59b6"/>
+          <path d="M360,230 Q392,212 424,230" stroke="#f5c842" stroke-width="1.5" fill="none" opacity="0.7"/>
+        </g>
+        <text x="390" y="175" font-size="24" class="float-item" style="animation-delay:0.3s">🌟</text>
+        <text x="420" y="200" font-size="16" class="float-item" style="animation-delay:1.5s" filter="url(#sparkle-filter)">✨</text>
+        <text x="430" y="250" font-size="18" class="float-item" style="animation-delay:0.8s">💎</text>
+
+        <!-- Far right scatter -->
+        <g class="float-item" style="animation-delay:1.3s">
+          <polygon points="445,185 453,162 461,185 453,198" fill="url(#gemPinkGrad)"/>
+          <polygon points="449,176 453,162 457,176" fill="white" opacity="0.5"/>
+        </g>
+        <text x="455" y="230" font-size="20" class="float-item" style="animation-delay:0.2s">✨</text>
+        <text x="440" y="165" font-size="14" class="float-item" style="animation-delay:1.7s">💜</text>
+
+        <!-- Charms scattered above box -->
+        <text x="150" y="105" font-size="22" class="float-item" style="animation-delay:0.6s">🔮</text>
+        <text x="310" y="110" font-size="20" class="float-item" style="animation-delay:1s">🦋</text>
+        <text x="220" y="85" font-size="18" class="float-item" style="animation-delay:0.4s" filter="url(#sparkle-filter)">✨</text>
+        <text x="265" y="95" font-size="14" class="float-item" style="animation-delay:1.3s">💎</text>
+        <text x="185" y="130" font-size="16" class="float-item" style="animation-delay:0.8s">⭐</text>
+        <text x="295" y="128" font-size="15" class="float-item" style="animation-delay:1.1s">🌟</text>
+
+        <!-- Jewelry piece (finished creation) floating top center -->
+        <g id="finished-piece" opacity="0" class="float-item" style="animation-delay:1.8s" filter="url(#glow-filter)">
+          <!-- Necklace pendant -->
+          <circle cx="250" cy="68" r="22" fill="none" stroke="#f5c842" stroke-width="2.5"/>
+          <polygon points="250,50 258,68 250,82 242,68" fill="url(#gemPinkGrad)"/>
+          <polygon points="250,50 254,62 250,70 246,62" fill="white" opacity="0.5"/>
+          <line x1="238" y1="52" x2="230" y2="40" stroke="#f5c842" stroke-width="2"/>
+          <line x1="262" y1="52" x2="270" y2="40" stroke="#f5c842" stroke-width="2"/>
+          <path d="M230,40 Q250,32 270,40" stroke="#f5c842" stroke-width="2" fill="none"/>
+          <text x="238" y="100" font-size="12" fill="#f5c842" opacity="0.8">✨ handmade ✨</text>
+        </g>
+
+        <!-- ── BOX BODY ── -->
+        <rect x="90" y="270" width="320" height="120" rx="12" fill="#3d1a5c" stroke="#9b59b6" stroke-width="2.5"/>
+        <!-- Wood grain -->
+        <line x1="130" y1="270" x2="130" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <line x1="180" y1="270" x2="180" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <line x1="230" y1="270" x2="230" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <line x1="280" y1="270" x2="280" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <line x1="330" y1="270" x2="330" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <line x1="370" y1="270" x2="370" y2="390" stroke="#5a2880" stroke-width="1.5" opacity="0.4"/>
+        <!-- Front band -->
+        <rect x="90" y="318" width="320" height="12" fill="#6b2d8b" opacity="0.7"/>
+        <!-- Gold trim -->
+        <rect x="90" y="270" width="320" height="5" rx="2" fill="#f5c842"/>
+        <rect x="90" y="384" width="320" height="5" rx="2" fill="#f5c842"/>
+        <rect x="90" y="270" width="5" height="120" fill="#f5c842"/>
+        <rect x="405" y="270" width="5" height="120" fill="#f5c842"/>
+        <!-- Corner studs -->
+        <circle cx="95" cy="275" r="5" fill="#f5c842"/>
+        <circle cx="405" cy="275" r="5" fill="#f5c842"/>
+        <circle cx="95" cy="385" r="5" fill="#f5c842"/>
+        <circle cx="405" cy="385" r="5" fill="#f5c842"/>
+        <!-- Keyhole -->
+        <circle cx="250" cy="330" r="10" fill="#f5c842"/>
+        <rect x="246" y="330" width="8" height="14" rx="3" fill="#f5c842"/>
+        <circle cx="250" cy="330" r="6" fill="#3d1a5c"/>
+
+        <!-- ── LID (animates open) ── -->
+        <g id="box-lid" style="transform-origin:250px 270px;">
+          <rect x="85" y="235" width="330" height="42" rx="12" fill="#4a1a6b" stroke="#9b59b6" stroke-width="2.5"/>
+          <!-- Lid trim -->
+          <rect x="85" y="235" width="330" height="5" rx="2" fill="#f5c842"/>
+          <rect x="85" y="272" width="330" height="4" fill="#f5c842"/>
+          <rect x="85" y="235" width="5" height="42" fill="#f5c842"/>
+          <rect x="410" y="235" width="5" height="42" fill="#f5c842"/>
+          <!-- Corner studs on lid -->
+          <circle cx="90" cy="240" r="5" fill="#f5c842"/>
+          <circle cx="410" cy="240" r="5" fill="#f5c842"/>
+          <!-- Lid handle -->
+          <rect x="220" y="220" width="60" height="18" rx="9" fill="#f5c842"/>
+          <rect x="228" y="224" width="44" height="10" rx="5" fill="#3d1a5c"/>
+          <!-- Lid grain -->
+          <line x1="140" y1="238" x2="140" y2="272" stroke="#6b2d8b" stroke-width="1.5" opacity="0.4"/>
+          <line x1="200" y1="238" x2="200" y2="272" stroke="#6b2d8b" stroke-width="1.5" opacity="0.4"/>
+          <line x1="300" y1="238" x2="300" y2="272" stroke="#6b2d8b" stroke-width="1.5" opacity="0.4"/>
+          <line x1="360" y1="238" x2="360" y2="272" stroke="#6b2d8b" stroke-width="1.5" opacity="0.4"/>
+        </g>
+
+        <!-- Light beam from inside -->
+        <g id="box-light" opacity="0">
+          <ellipse cx="250" cy="270" rx="120" ry="60" fill="url(#lightGrad)"/>
+        </g>
+
+        <!-- Inside box overflow — things spilling over the rim -->
+        <g id="floating-treasures" opacity="0">
+          <!-- Spill left over rim -->
+          <g class="float-item" style="animation-delay:0.3s">
+            <circle cx="130" cy="262" r="7" fill="#e8a0bf" opacity="0.9"/>
+            <circle cx="148" cy="255" r="7" fill="#9b59b6" opacity="0.9"/>
+            <circle cx="166" cy="258" r="7" fill="#d4b8e0" opacity="0.9"/>
+            <path d="M130,262 Q148,250 166,258" stroke="#f5c842" stroke-width="1.5" fill="none" opacity="0.6"/>
+          </g>
+          <!-- Crystal spilling right -->
+          <g class="float-item" style="animation-delay:0.7s" filter="url(#sparkle-filter)">
+            <polygon points="340,245 350,218 360,245 350,260" fill="url(#crystalGrad)"/>
+            <polygon points="345,235 350,218 355,235" fill="white" opacity="0.6"/>
+          </g>
+          <!-- Charms tumbling out center -->
+          <text x="215" y="255" font-size="20" class="float-item" style="animation-delay:0.5s">🔑</text>
+          <text x="255" y="248" font-size="18" class="float-item" style="animation-delay:0.9s">🦋</text>
+          <text x="290" y="258" font-size="16" class="float-item" style="animation-delay:1.2s">⭐</text>
+          <!-- Ribbon tumble -->
+          <path d="M175,268 Q200,248 225,265 Q250,280 275,262" stroke="#e8a0bf" stroke-width="3" fill="none" opacity="0.7" class="float-item" style="animation-delay:1s"/>
+          <!-- Gem tumble -->
+          <g class="float-item" style="animation-delay:1.4s" filter="url(#sparkle-filter)">
+            <polygon points="375,252 383,232 391,252 383,264" fill="url(#gemPinkGrad)"/>
+            <polygon points="379,244 383,232 387,244" fill="white" opacity="0.5"/>
+          </g>
+          <!-- Sparkle burst from inside -->
+          <text x="195" y="278" font-size="14" class="float-item" style="animation-delay:0.6s">✨</text>
+          <text x="295" y="272" font-size="14" class="float-item" style="animation-delay:1.1s">✨</text>
+          <text x="245" y="285" font-size="12" class="float-item" style="animation-delay:0.8s">💎</text>
+        </g>
+
+      </svg>
+    </div>
+
+    <!-- Story headline -->
+    <p class="hero-eyebrow" style="margin-top:1rem;">✦ Las Vegas, Nevada · Handcrafted with Love ✦</p>
+    <h1 style="margin-bottom:0.6rem;">Where Broken Pieces Become <em>Beautiful Things</em></h1>
+
+    <!-- Story narrative -->
+    <div class="story-scroll" id="story-scroll">
+      <p class="story-line" id="sl1">Inside my Treasure Box lives a little bit of everything...</p>
+      <p class="story-line" id="sl2">A little glass. A little crystal. An old key. A forgotten charm.</p>
+      <p class="story-line" id="sl3">A piece of jewelry. A bead. A memory.</p>
+      <p class="story-line" id="sl4">Some pieces are found. Some are purchased. Some are broken.</p>
+      <p class="story-line" id="sl5">Some are simply <em>waiting for a new purpose.</em></p>
+      <p class="story-line" id="sl6" style="color:var(--blush);font-weight:600;">I open the box... and let creativity decide what they can become. ✨</p>
+    </div>
+
+    <p class="hero-tagline" style="margin-top:1rem;">Every creation is handmade with love &nbsp;·&nbsp; Every piece is one-of-a-kind<br>No two are ever exactly the same.</p>
+
+    <div class="hero-btns" style="margin-top:1.8rem;">
+      <a href="#shop" class="btn-primary">✨ Browse the Collection</a>
+      <a href="tel:4022979595" class="btn-outline">📞 (402) 297-9595</a>
+    </div>
+    <div class="hero-trust" style="margin-top:2rem;">
+      <span class="trust-pill">💜 Handmade with love</span>
+      <span class="trust-pill">✨ One of a kind</span>
+      <span class="trust-pill">💎 No two ever the same</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── SHOP ─────────────────────────────────────────────── -->
+<section id="shop">
+  <div class="addons-inner">
+    <div class="section-header">
+      <span class="eyebrow" style="color:var(--violet)">✦ The Collection</span>
+      <h2 style="color:var(--navy)">The Collection</h2>
+      <p style="color:var(--muted)">Jewelry, wind chimes, delicate home goods & more — each one handcrafted by Kyleah. Call or text to claim yours before it finds another home.</p>
+    </div>
+    <div class="shop-grid" id="shop-grid">
+      <!-- Items injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ── WHAT'S INCLUDED ──────────────────────────────────── -->
+<section class="section" id="included">
+  <div class="section-header">
+    <span class="eyebrow">✦ What You Get</span>
+    <h2>Every Piece, Made with Heart</h2>
+    <p>From pieces that once seemed forgotten comes something beautiful enough to treasure.</p>
+  </div>
+  <div class="checklist-grid">
+    <div class="check-item"><div class="check-icon">💎</div><div class="check-text"><strong>Handcrafted by Kyleah</strong><span>Every single piece is made by hand — no machines, no mass production, ever.</span></div></div>
+    <div class="check-item"><div class="check-icon">✨</div><div class="check-text"><strong>Truly One-of-a-Kind</strong><span>No two pieces are ever exactly the same. What you hold is the only one in existence.</span></div></div>
+    <div class="check-item"><div class="check-icon">💜</div><div class="check-text"><strong>Made with Love</strong><span>Every bead, charm, crystal, and key is chosen with intention and assembled with care.</span></div></div>
+    <div class="check-item"><div class="check-icon">💌</div><div class="check-text"><strong>Story Card Included</strong><span>Each piece comes with a card sharing the story of its transformation.</span></div></div>
+    <div class="check-item"><div class="check-icon">📦</div><div class="check-text"><strong>Beautifully Packaged</strong><span>Carefully wrapped for local pickup or shipping to arrive perfectly pristine.</span></div></div>
+    <div class="check-item"><div class="check-icon">🤝</div><div class="check-text"><strong>Direct from the Artist</strong><span>You're buying straight from Kyleah — text or call her anytime with questions.</span></div></div>
+  </div>
+</section>
+
+<div class="gem-divider">◆ ◇ ◆ ◇ ◆</div>
+
+<!-- ── ADD-ONS ────────────────────────────────────────────── -->
+<section id="addons">
+  <div class="addons-inner">
+    <div class="section-header">
+      <span class="eyebrow">✦ Extras</span>
+      <h2>Add-On Services</h2>
+      <p style="color:rgba(255,255,255,0.7)">Make your treasure truly yours. Ask about any of these when you call.</p>
+    </div>
+    <div class="addons-grid">
+      <div class="addon-card"><div class="addon-emoji">💍</div><div class="addon-name">Custom Jewelry</div><div class="addon-desc">Share your vision and Kyleah will hand-craft a piece just for you — your colors, your style.</div></div>
+      <div class="addon-card"><div class="addon-emoji">🎁</div><div class="addon-name">Gift Wrapping</div><div class="addon-desc">Beautifully wrapped with ribbon and a handwritten card — ready to give as-is.</div></div>
+      <div class="addon-card"><div class="addon-emoji">🪟</div><div class="addon-name">Custom Wind Chime</div><div class="addon-desc">Choose your colors, charms, and crystals. Kyleah assembles something uniquely yours.</div></div>
+      <div class="addon-card"><div class="addon-emoji">🌟</div><div class="addon-name">Custom Commission</div><div class="addon-desc">Something specific in mind? Describe it and Kyleah will bring it to life from her Treasure Box.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── PRICING ──────────────────────────────────────────── -->
+<section class="section" id="pricing">
+  <div class="section-header">
+    <span class="eyebrow">✦ Pricing</span>
+    <h2>Fair Prices, No Surprises</h2>
+  </div>
+  <div class="pricing-banner">
+    <h3>Prices Are Set Per Item</h3>
+    <p>Every treasure is priced individually based on its story, condition, craftsmanship, and materials. You'll always see the price clearly listed on each piece.</p>
+    <p>No hidden fees. No bidding wars. If a price isn't right for you, just say so — we're real people and happy to talk.</p>
+    <p><strong style="color:var(--plum)">Custom commissions and add-ons are quoted individually.</strong> Call or text for a fast, friendly quote.</p>
+    <div class="pricing-pays">
+      <span class="pay-pill">💵 Cash</span>
+      <span class="pay-pill">📱 Venmo</span>
+      <span class="pay-pill">💚 CashApp</span>
+      <span class="pay-pill">🅿️ PayPal</span>
+      <span class="pay-pill">🍎 Apple Pay</span>
+    </div>
+  </div>
+</section>
+
+<!-- ── TRANSFORMATION BANNER ─────────────────────────────── -->
+<section class="transformation">
+  <div class="transformation-inner">
+    <div class="sparkle-burst">
+      <span class="firework">✨</span>
+      <span class="firework">💎</span>
+      <span class="firework">✨</span>
+      <span class="firework">🌟</span>
+      <span class="firework">✨</span>
+      <span class="firework">💜</span>
+      <span class="firework">✨</span>
+    </div>
+    <blockquote>"Some pieces are found. Some are purchased. Some are broken. Some are simply waiting for a new purpose."</blockquote>
+    <p>I gather them from my Treasure Box and let creativity decide what they can become.</p>
+    <p style="color:rgba(255,255,255,0.55); font-size:0.9rem;">A little glass. A little crystal. An old key. A forgotten charm.<br>A piece of jewelry. A bead. A memory.</p>
+    <p style="color:rgba(255,255,255,0.8); font-weight:600; margin-top:1.2rem;">Every creation is handmade with love.<br>Every piece is one-of-a-kind. No two are ever exactly the same.</p>
+    <p style="color:rgba(255,255,255,0.65); font-style:italic; margin-top:0.8rem;">From pieces that once seemed forgotten comes something beautiful enough to treasure.</p>
+    <div class="transformation-words">
+      <span class="transformation-word">Transformation</span>
+      <span class="transformation-word">Creativity</span>
+      <span class="transformation-word">Beauty</span>
+    </div>
+    <div class="sparkle-burst" style="margin-top:1.5rem;">
+      <span class="firework">🎆</span>
+      <span class="firework">✨</span>
+      <span class="firework">🎇</span>
+      <span class="firework">💫</span>
+      <span class="firework">🎆</span>
+    </div>
+  </div>
+</section>
+
+<div class="gem-divider">◆ ◇ ◆ ◇ ◆</div>
+
+<!-- ── REVIEWS ───────────────────────────────────────────── -->
+<section id="reviews">
+  <div class="reviews-inner">
+    <div class="section-header">
+      <span class="eyebrow">✦ Happy Treasure Hunters</span>
+      <h2>What Customers Are Saying</h2>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Kyleah made me a custom wind chime with the most beautiful crystals and charms. Every time the breeze catches it I smile. Absolutely stunning."</p><span class="review-author">— Maria T., Las Vegas</span></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"I bought a bracelet as a birthday gift and she was in tears — in the best way. You can feel the love and intention in every single bead."</p><span class="review-author">— James R., Henderson, NV</span></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Super easy to work with — texted Kyleah, got a fast response, and picked up same day. The craftsmanship is honestly unlike anything you'll find in a store."</p><span class="review-author">— Denise K., Las Vegas</span></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"The prices are so fair and everything is exactly as described. I've bought four pieces now and every one is a conversation starter. People always ask where I got them."</p><span class="review-author">— Terrence B., Las Vegas</span></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Not just a shop — a real artist. You can feel the love in every piece. This is where I come first whenever I want something truly unique and meaningful."</p><span class="review-author">— Carmen L., Summerlin, NV</span></div>
+      <div class="review-card"><div class="review-stars">★★★★★</div><p class="review-text">"Kyleah turned a broken piece of jewelry that meant everything to me into something brand new and even more beautiful. I will treasure it forever."</p><span class="review-author">— Sandra M., North Las Vegas</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ──────────────────────────────────────────────── -->
+<section class="section" id="faq">
+  <div class="section-header">
+    <span class="eyebrow">✦ Questions</span>
+    <h2>Frequently Asked</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Are all items truly one-of-a-kind? <span class="arrow">▾</span></button>
+      <div class="faq-a">Yes! Every piece is handcrafted or refurbished individually. Once it's sold, it's gone — though we can sometimes create something similar on request.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">How do I buy something? <span class="arrow">▾</span></button>
+      <div class="faq-a">Call or text us at (402) 297-9595. We'll confirm the item is available, arrange payment, and set up pickup or shipping. Easy as that.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Do you do custom orders? <span class="arrow">▾</span></button>
+      <div class="faq-a">Absolutely! We love bringing your vision to life. Reach out to discuss your idea and we'll put together a custom piece just for you. Pricing depends on materials and complexity.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Can I pick up locally in Las Vegas? <span class="arrow">▾</span></button>
+      <div class="faq-a">Yes, local pickup is available in Las Vegas, NV. We can also arrange shipping for most items — just ask when you call.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">What if something arrives damaged? <span class="arrow">▾</span></button>
+      <div class="faq-a">We package everything carefully, but if something arrives damaged, contact us right away with a photo. We'll make it right — no hassle.</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" onclick="toggleFaq(this)">Can I bring you something to refurbish? <span class="arrow">▾</span></button>
+      <div class="faq-a">Yes! We love restore-and-return projects. Call us to describe what you have and we'll give you a free quote before you bring anything in.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ────────────────────────────────────────────── -->
+<footer>
+  <p><strong>Kyleah's Treasure Box</strong></p>
+  <p>Las Vegas, Nevada · <a href="tel:4022979595" style="color:var(--lavender)">(402) 297-9595</a></p>
+  <p style="margin-top:0.5rem">✨ Handcrafted with Love · Every Piece One-of-a-Kind · No Two Ever the Same ✨</p>
+  <p style="margin-top:0.4rem; font-style:italic; color:rgba(255,255,255,0.4);">Where Broken Pieces Become Beautiful Things</p>
+  <p style="margin-top:1rem; font-size:0.75rem; opacity:0.5;">© 2026 Lost Treasures Found. All rights reserved.</p>
+</footer>
+
+<!-- ── STICKY CTA ─────────────────────────────────────────── -->
+<div class="sticky-cta">
+  <span class="sticky-text">✨ Every piece is one-of-a-kind — <strong>claim yours before it's gone!</strong></span></span>
+  <a href="tel:4022979595" class="sticky-btn">📞 (402) 297-9595</a>
+</div>
+
+<!-- ── ADMIN TRIGGER ──────────────────────────────────────── -->
+<button class="admin-trigger" onclick="openAdmin()" title="Add new item">＋</button>
+
+<!-- ── ADMIN PANEL ────────────────────────────────────────── -->
+<div id="admin-panel">
+  <div class="admin-box">
+    <h3>✦ Add New Item</h3>
+    <div class="form-group">
+      <label>Photo</label>
+      <input type="file" id="item-photo" accept="image/*" onchange="previewPhoto(this)" style="display:none" />
+      <div class="img-preview-wrap" onclick="document.getElementById('item-photo').click()" id="img-preview-wrap">
+        <div class="upload-hint">📸 Tap to add photo from your phone<br><small>JPG, PNG, HEIC supported</small></div>
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Item Name</label>
+      <input type="text" id="item-title" placeholder="e.g. Vintage Oak Side Table" />
+    </div>
+    <div class="form-group">
+      <label>Description</label>
+      <textarea id="item-desc" placeholder="Tell its story — condition, materials, what makes it special..."></textarea>
+    </div>
+    <div class="form-group">
+      <label>Price (USD)</label>
+      <input type="number" id="item-price" placeholder="e.g. 45" min="0" step="0.01" />
+    </div>
+    <div class="form-group">
+      <label>Status</label>
+      <select id="item-status">
+        <option value="available">Available</option>
+        <option value="sold">Sold</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>Badge (optional)</label>
+      <input type="text" id="item-badge" placeholder="e.g. New Arrival, Holiday Special" />
+    </div>
+    <div class="admin-btns">
+      <button class="btn-cancel" onclick="closeAdmin()">Cancel</button>
+      <button class="btn-save" onclick="saveItem()">Add to Shop ✦</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // ── GEM ANIMATION ──────────────────────────────────
+  const container = document.getElementById('gems-container');
+  for (let i = 0; i < 18; i++) {
+    const gem = document.createElement('div');
+    gem.className = 'gem';
+    const size = 6 + Math.random() * 14;
+    gem.style.cssText = `
+      width:${size}px; height:${size}px;
+      left:${Math.random()*100}%;
+      animation-duration:${8+Math.random()*16}s;
+      animation-delay:${Math.random()*12}s;
+      background:${['#e8a0bf','#d4b8e0','#9b59b6','#7b8cde'][Math.floor(Math.random()*4)]};
+    `;
+    container.appendChild(gem);
+  }
+
+  // ── FIREWORKS CANVAS ───────────────────────────────
+  const canvas = document.getElementById('fireworks-canvas');
+  const ctx = canvas.getContext('2d');
+  let particles = [];
+
+  function resizeCanvas() {
+    const hero = document.getElementById('home');
+    canvas.width = hero.offsetWidth;
+    canvas.height = hero.offsetHeight;
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  class Particle {
+    constructor(x, y, color) {
+      this.x = x; this.y = y;
+      this.color = color;
+      const angle = Math.random() * Math.PI * 2;
+      const speed = 1.5 + Math.random() * 4;
+      this.vx = Math.cos(angle) * speed;
+      this.vy = Math.sin(angle) * speed;
+      this.life = 1;
+      this.decay = 0.012 + Math.random() * 0.018;
+      this.size = 2 + Math.random() * 3;
+      this.trail = [];
+    }
+    update() {
+      this.trail.push({x: this.x, y: this.y});
+      if (this.trail.length > 6) this.trail.shift();
+      this.x += this.vx;
+      this.y += this.vy;
+      this.vy += 0.06;
+      this.vx *= 0.98;
+      this.life -= this.decay;
+    }
+    draw() {
+      // Trail
+      for (let i = 0; i < this.trail.length; i++) {
+        const alpha = (i / this.trail.length) * this.life * 0.4;
+        ctx.beginPath();
+        ctx.arc(this.trail[i].x, this.trail[i].y, this.size * 0.5, 0, Math.PI * 2);
+        ctx.fillStyle = this.color.replace('1)', `${alpha})`);
+        ctx.fill();
+      }
+      ctx.beginPath();
+      ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+      ctx.fillStyle = this.color.replace('1)', `${this.life})`);
+      ctx.fill();
+      // Sparkle cross
+      if (this.life > 0.5) {
+        ctx.strokeStyle = this.color.replace('1)', `${this.life * 0.6})`);
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(this.x - this.size * 2, this.y);
+        ctx.lineTo(this.x + this.size * 2, this.y);
+        ctx.moveTo(this.x, this.y - this.size * 2);
+        ctx.lineTo(this.x, this.y + this.size * 2);
+        ctx.stroke();
+      }
+    }
+  }
+
+  const fireworkColors = [
+    'rgba(232,160,191,1)',
+    'rgba(212,184,224,1)',
+    'rgba(155,89,182,1)',
+    'rgba(123,140,222,1)',
+    'rgba(245,200,66,1)',
+    'rgba(255,255,255,1)',
+  ];
+
+  function launchFirework() {
+    const x = canvas.width * (0.1 + Math.random() * 0.8);
+    const y = canvas.height * (0.05 + Math.random() * 0.5);
+    const color = fireworkColors[Math.floor(Math.random() * fireworkColors.length)];
+    const count = 40 + Math.floor(Math.random() * 30);
+    for (let i = 0; i < count; i++) {
+      particles.push(new Particle(x, y, color));
+    }
+  }
+
+  function animateFireworks() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    particles = particles.filter(p => p.life > 0);
+    particles.forEach(p => { p.update(); p.draw(); });
+    requestAnimationFrame(animateFireworks);
+  }
+  animateFireworks();
+
+  // Launch fireworks on interval
+  setInterval(launchFirework, 1800);
+  setTimeout(launchFirework, 200);
+  setTimeout(launchFirework, 600);
+
+  // ── TREASURE BOX ANIMATION ─────────────────────────
+  function openTreasureBox() {
+    const lid = document.getElementById('box-lid');
+    const light = document.getElementById('box-light');
+    const treasures = document.getElementById('floating-treasures');
+    const finished = document.getElementById('finished-piece');
+    if (lid) lid.classList.add('open');
+    if (light) setTimeout(() => light.classList.add('show'), 800);
+    if (treasures) setTimeout(() => treasures.classList.add('show'), 1200);
+    if (finished) setTimeout(() => finished.classList.add('show'), 2000);
+  }
+
+  // Open box after short delay
+  setTimeout(openTreasureBox, 600);
+
+  // ── STORY SCROLL ANIMATION ─────────────────────────
+  const storyLines = document.querySelectorAll('.story-line');
+  storyLines.forEach((line, i) => {
+    setTimeout(() => line.classList.add('visible'), 1200 + (i * 600));
+  });
+
+  // ── FAQ ────────────────────────────────────────────
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!isOpen) item.classList.add('open');
+  }
+
+  // ── INVENTORY (localStorage) ───────────────────────
+  let items = JSON.parse(localStorage.getItem('ltf_items') || '[]');
+  let editingIndex = null;
+  let pendingPhotoData = null;
+
+  function renderShop() {
+    const grid = document.getElementById('shop-grid');
+    if (items.length === 0) {
+      grid.innerHTML = `
+        <div class="shop-empty">
+          <div class="big-gem">✨💜✨</div>
+          <h3 style="font-family:'Playfair Display',serif;color:var(--navy);margin-bottom:0.5rem">New creations arriving soon!</h3>
+          <p>Kyleah is busy at her Treasure Box — check back or call <a href="tel:4022979595" style="color:var(--plum);font-weight:700">(402) 297-9595</a> to ask what's ready.</p>
+        </div>`;
+      return;
+    }
+    grid.innerHTML = items.map((item, i) => `
+      <div class="item-card">
+        <div class="item-img-wrap">
+          ${item.photo
+            ? `<img src="${item.photo}" alt="${item.title}" loading="lazy" />`
+            : `<div class="item-img-placeholder"><span class="gem-icon">✦</span><span>Photo coming soon</span></div>`}
+          ${item.badge ? `<span class="item-badge">${item.badge}</span>` : ''}
+        </div>
+        <div class="item-body">
+          <div class="item-title">${item.title}</div>
+          <div class="item-desc">${item.desc}</div>
+          <div class="item-footer">
+            <span class="item-price">$${parseFloat(item.price).toFixed(2)}</span>
+            ${item.status === 'sold'
+              ? `<span class="sold-badge">Sold ✓</span>`
+              : `<a href="tel:4022979595" class="item-cta">Claim This ✦</a>`}
+          </div>
+        </div>
+      </div>
+    `).join('');
+  }
+
+  // ── ADMIN ──────────────────────────────────────────
+  function openAdmin() {
+    const pin = prompt('Enter PIN to manage inventory:');
+    if (pin === null) return;
+    if (pin !== '2171964') {
+      alert('Incorrect PIN. Please try again.');
+      return;
+    }
+    document.getElementById('admin-panel').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeAdmin() {
+    document.getElementById('admin-panel').classList.remove('open');
+    document.body.style.overflow = '';
+    resetForm();
+  }
+  function resetForm() {
+    document.getElementById('item-title').value = '';
+    document.getElementById('item-desc').value = '';
+    document.getElementById('item-price').value = '';
+    document.getElementById('item-status').value = 'available';
+    document.getElementById('item-badge').value = '';
+    document.getElementById('item-photo').value = '';
+    document.getElementById('img-preview-wrap').innerHTML = `<div class="upload-hint">📸 Tap to add photo from your phone<br><small>JPG, PNG, HEIC supported</small></div>`;
+    pendingPhotoData = null;
+    editingIndex = null;
+  }
+  function previewPhoto(input) {
+    const file = input.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = e => {
+      pendingPhotoData = e.target.result;
+      document.getElementById('img-preview-wrap').innerHTML = `<img src="${pendingPhotoData}" alt="Preview" />`;
+    };
+    reader.readAsDataURL(file);
+  }
+  function saveItem() {
+    const title = document.getElementById('item-title').value.trim();
+    const desc = document.getElementById('item-desc').value.trim();
+    const price = document.getElementById('item-price').value;
+    if (!title || !price) { alert('Please add at least a name and price.'); return; }
+    const item = {
+      title, desc,
+      price: parseFloat(price),
+      status: document.getElementById('item-status').value,
+      badge: document.getElementById('item-badge').value.trim(),
+      photo: pendingPhotoData || null
+    };
+    if (editingIndex !== null) {
+      items[editingIndex] = item;
+    } else {
+      items.unshift(item);
+    }
+    localStorage.setItem('ltf_items', JSON.stringify(items));
+    renderShop();
+    closeAdmin();
+  }
+
+  // Close admin on backdrop click
+  document.getElementById('admin-panel').addEventListener('click', function(e) {
+    if (e.target === this) closeAdmin();
+  });
+
+  // ── INIT ───────────────────────────────────────────
+  renderShop();
+</script>
+</body>
+</html>
